@@ -1,24 +1,27 @@
-# Hi, I'm Mohaib Afnan 👋
+# England Sports POS — Retail Point of Sale & Inventory System
 
-**Full-Stack Web & Desktop Developer | PHP, Laravel, Vue.js, Flutter & POS Systems**
+A fast, user-friendly Point of Sale (POS) and inventory management web application built for sports retail stores to handle counter billing, stock control, and daily sales reporting.
 
-I build reliable, business-ready software—from multi-tenant SaaS platforms and desktop management systems to offline-first Point of Sale (POS) and inventory applications.
+## ✨ Key Features
+- **Fast POS Checkout:** Quick product lookup, cart management, discount calculation, and instant receipt generation.
+- **Inventory & Stock Control:** Real-time stock updates on every sale, category organization, and low-stock visibility.
+- **Customer & Supplier Records:** Track customer purchases, dealer details, and restocking history.
+- **Sales & Profit Reports:** Daily, monthly, and itemized sales summaries to monitor store performance.
 
-### 🚀 What I Build
-- **SaaS & Enterprise Web Platforms:** Scalable multi-role systems using PHP, Laravel, Vue.js, and MySQL.
-- **Point of Sale (POS) & Inventory Software:** Fast, retail-ready billing, stock tracking, and reporting applications.
-- **Offline-First & Desktop Solutions:** Lightweight applications engineered to run smoothly in low-connectivity environments.
+## 🛠️ Tech Stack
+- **Backend:** PHP
+- **Database:** MySQL
+- **Frontend:** HTML5, CSS3, JavaScript, jQuery, AJAX, Bootstrap
 
-### 🛠️ Tech Stack
-- **Backend:** PHP, Laravel, MySQL, SQLite, REST APIs
-- **Frontend:** JavaScript, Vue.js, jQuery, AJAX, HTML5, CSS3, Bootstrap / Tailwind CSS
-- **Mobile & Desktop:** Dart, Flutter, Desktop Packaging
-
-### 📌 Featured Projects
-- **[Eduminio-Desktop](https://github.com/MohaibAfnan/Eduminio-Desktop):** Multi-tenant school management desktop & web platform with student, teacher, and admin portals.
-- **[England-SportsPOS](https://github.com/MohaibAfnan/England-SportsPOS):** Retail Point of Sale and inventory management system tailored for sports merchandise and billing.
-- **[PharmaBot](https://github.com/MohaibAfnan/pharmabot):** Pharmacy sales, barcode scanning, and medicine inventory web application.
-
-### 📫 Connect With Me
-- **GitHub:** [@MohaibAfnan](https://github.com/MohaibAfnan)
-- **Email:** mohaibraskhani@gmail.com
+## ⚙️ Local Installation
+1. **Clone the repository into your local server directory (e.g., WAMP `www/` or XAMPP `htdocs/`):**
+   ```bash
+   git clone [https://github.com/MohaibAfnan/England-SportsPOS.git](https://github.com/MohaibAfnan/England-SportsPOS.git)
+   ```
+2. **Database Setup:**
+   - Open **phpMyAdmin** and create a new database (e.g., `england_sports_pos`).
+   - Import the provided `.sql` database file from the project folder.
+3. **Configure Database Connection:**
+   - Update your database credentials (`host`, `username`, `password`, `database`) in the project's database configuration file.
+4. **Launch the Application:**
+   - Start Apache and MySQL, then open `http://localhost/England-SportsPOS` in your browser.
